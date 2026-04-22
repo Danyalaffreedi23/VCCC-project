@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Browser Shield</title>
+    <style>
+      body {
+        width: 320px;
+        margin: 0;
+        padding: 12px;
+        font: 13px system-ui, sans-serif;
+        color: #0b1220;
+      }
+      .row {
+        display: grid;
+        gap: 6px;
+        margin-top: 10px;
+      }
+      button {
+        padding: 8px 10px;
+        border-radius: 10px;
+        border: 1px solid #cbd5e1;
+        background: #0f172a;
+        color: white;
+        cursor: pointer;
+      }
+      button.secondary {
+        background: white;
+        color: #0f172a;
+      }
+      input {
+        width: 100%;
+        padding: 8px;
+        border-radius: 10px;
+        border: 1px solid #cbd5e1;
+      }
+      .muted {
+        color: #64748b;
+        line-height: 1.4;
+      }
+      code {
+        font-size: 12px;
+      }
+    </style>
+  </head>
+  <body>
+    <div style="font-weight: 700">SentinelAI Browser Shield</div>
+    <p class="muted" style="margin: 8px 0 0">
+      Uses a short-lived token from your existing web session. API calls go directly to your API origin (not the Vite
+      dev server).
+    </p>
+    <div class="row">
+      <label for="apiBase">API base</label>
+      <input id="apiBase" autocomplete="off" />
+    </div>
+    <div class="row">
+      <button id="save" class="secondary" type="button">Save API base</button>
+      <button id="openBridge" type="button">Open link page</button>
+      <button id="refreshPolicy" class="secondary" type="button">Fetch policy now</button>
+    </div>
+    <div class="row">
+      <div class="muted">Status</div>
+      <div id="status" class="muted"><code>idle</code></div>
+    </div>
+    <script src="popup.js"></script>
+  </body>
+</html>

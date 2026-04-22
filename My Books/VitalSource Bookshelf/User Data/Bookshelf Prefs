@@ -1,0 +1,52 @@
+<preferences>
+	<item name="9781119707080.epublastbuiltdate" value="Thu, 11 Aug 2022 14:31:41 GMT"/>
+	<item name="9781509533459.epublastbuiltdate" value="Wed, 26 Feb 2020 19:03:25 GMT"/>
+	<item name="AssetVersionCheck.Rect" value="618 342 918 491"/>
+	<item name="AssetVersionCheck.WindowState" value="0"/>
+	<item name="BookshelfVersionCheckDialog.Rect" value="454 318 754 449"/>
+	<item name="BookshelfVersionCheckDialog.WindowState" value="0"/>
+	<item name="BookshelfWindow.AssetDetailsSplit" value="200"/>
+	<item name="BookshelfWindow.Rect" value="24 24 1184 744"/>
+	<item name="BookshelfWindow.SelectedBook" value="vbk:9781509533459"/>
+	<item name="BookshelfWindow.SelectedBookItem" value=""/>
+	<item name="BookshelfWindow.SelectedBookUri" value="vbk:9781509533459"/>
+	<item name="BookshelfWindow.SelectedCategory" value="All Titles"/>
+	<item name="BookshelfWindow.SelectedCategoryID" value="4294967295"/>
+	<item name="BookshelfWindow.ShowDetails" value="1"/>
+	<item name="BookshelfWindow.ShowTitlesAsList" value="0"/>
+	<item name="BookshelfWindow.Split1" value="240"/>
+	<item name="BookshelfWindow.WindowState" value="0"/>
+	<item name="EnableAnalytics" value="1"/>
+	<item name="EventsURL" value="https://events.vitalbook.com/logs.json"/>
+	<item name="GoToPageDialog.Rect" value="637 351 898 464"/>
+	<item name="GoToPageDialog.WindowState" value="0"/>
+	<item name="LastSoftwareVersionCheck" value="9/27/2023"/>
+	<item name="OnlineBaseURL" value="https://bookshelf.vitalsource.com/"/>
+	<item name="PostponeSoftwareVersionCheck" value="YES"/>
+	<item name="RememberMe" value="1"/>
+	<item name="email" value="danyalaffreedi@gmail.com"/>
+	<item name="encAccessToken" value="6W3e3V5uM5Kv/ezcHIt1AjhIizqduOdnjz3c/xWBYyMu7l+WSyt50p632isgMn+r
+"/>
+	<item name="encpassword" value="qzgnaZ3kjOQ6nHGU3grk2Q== "/>
+	<item name="startup.eula_done" value="1"/>
+	<item name="vbk:9781119707080.BookZoom" value="180"/>
+	<item name="vbk:9781119707080.FastHighlights" value="0"/>
+	<item name="vbk:9781119707080.Rect" value="318 48 1218 768"/>
+	<item name="vbk:9781119707080.ShowNav" value="1"/>
+	<item name="vbk:9781119707080.ShowOutline" value="0"/>
+	<item name="vbk:9781119707080.ShowPageNumbers" value="1"/>
+	<item name="vbk:9781119707080.ShowToolbar" value="1"/>
+	<item name="vbk:9781119707080.Split1" value="300"/>
+	<item name="vbk:9781119707080.WindowState" value="2"/>
+	<item name="vbk:9781119707080.nextversioncheck" value="2/20/2023"/>
+	<item name="vbk:9781509533459.BookZoom" value="100"/>
+	<item name="vbk:9781509533459.FastHighlights" value="0"/>
+	<item name="vbk:9781509533459.Rect" value="760 0 1544 824"/>
+	<item name="vbk:9781509533459.ShowNav" value="1"/>
+	<item name="vbk:9781509533459.ShowOutline" value="0"/>
+	<item name="vbk:9781509533459.ShowPageNumbers" value="1"/>
+	<item name="vbk:9781509533459.ShowToolbar" value="1"/>
+	<item name="vbk:9781509533459.Split1" value="300"/>
+	<item name="vbk:9781509533459.WindowState" value="0"/>
+	<item name="vbk:9781509533459.nextversioncheck" value="9/29/2023"/>
+</preferences>
